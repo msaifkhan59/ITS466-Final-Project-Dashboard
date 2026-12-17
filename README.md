@@ -6,6 +6,8 @@ Author: Muhammad Saif Ullah (Purdue University Northwest)
 
 Path: A (with an LLM), see `llm_log.md`. I built on the course starter kit and used AI for review and smaller changes.
 
+**Live dashboard:** [Open the dashboard](https://summit-stream-dashboard.streamlit.app)
+
 ## What it is
 
 An interactive Streamlit dashboard for a regional sales manager at Summit & Stream Outfitters
@@ -76,7 +78,6 @@ llm_log.md           LLM log (Path A)
 - Prior-year comparison on the KPI cards
 - Metric selector for the map (profit margin, return rate)
 - Click-to-filter from charts
-- Deploy to Streamlit Community Cloud
 
 ## Course resources
 
